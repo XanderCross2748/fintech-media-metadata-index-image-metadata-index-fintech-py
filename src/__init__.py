@@ -1,0 +1,1 @@
+"""Fintech media indexing example."""
